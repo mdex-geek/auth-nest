@@ -1,0 +1,27 @@
+meta {
+  name: refresh
+  type: http
+  seq: 5
+}
+
+post {
+  url: 127.0.0.1:8080/auth/refresh
+  body: formUrlEncoded
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoidGVzdEBpby5jb20iLCJpYXQiOjE3NjQxMTU4MDMsImV4cCI6MTc2NDcyMDYwM30.EJ73ZVThaLZ-xg2dIwqwihd6Z0XHOevvZunTI-vgurHYflbPsiy2rEe0UVA6MqAcy4PCS7Ujsd-ibZr5lemkuw
+}
+
+body:json {
+  {
+    "email":"test@io.com",
+    "password":"home@123US"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,28 @@
+meta {
+  name: signup
+  type: http
+  seq: 1
+}
+
+post {
+  url: 127.0.0.1:8080/auth/local/signup
+  body: formUrlEncoded
+  auth: inherit
+}
+
+body:json {
+  {
+    "email":"test@io.com",
+    "password":"home@123US"
+  }
+}
+
+body:form-urlencoded {
+  email: test@io.com
+  password: house@123CARD
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

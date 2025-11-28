@@ -1,0 +1,27 @@
+meta {
+  name: logout
+  type: http
+  seq: 4
+}
+
+post {
+  url: 127.0.0.1:8080/auth/logout
+  body: formUrlEncoded
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoidGVzdEBpby5jb20iLCJpYXQiOjE3NjQwNTUxOTQsImV4cCI6MTc2NDA1NjA5NH0.kiP1gvtns_9CKGSDQal1Fk9EnhL7xlEu7Kxs3br1oZZwG_dz7kMgnn7xi1nfGHdk07Rk-uDleF331VO8k7tG9g
+}
+
+body:json {
+  {
+    "email":"test@io.com",
+    "password":"home@123US"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
